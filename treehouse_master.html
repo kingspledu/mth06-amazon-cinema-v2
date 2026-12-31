@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Magic Tree House Series — Master Architectural Consistency Bible (4 Sheets)</title>
+<style>
+  :root {
+    --bg: #0f1311; --surface: #171e1a; --surface-2: #212c26;
+    --text: #f3f1ea; --muted: #a6b0a8; --border: #2f3f36;
+    --accent: #e5b24c;
+  }
+  [data-theme="light"] {
+    --bg: #f6f4ec; --surface: #ffffff; --surface-2: #ece8dc;
+    --text: #1c1d1a; --muted: #5d635c; --border: #d8d4c6;
+    --accent: #2c6844;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  .topbar { max-width: 1280px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .brand { font-weight: 800; font-size: 1.04rem; display: flex; align-items: center; gap: 8px; }
+  .pill { background: var(--accent); color: #111; padding: 2px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; }
+  .nav { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  main { max-width: 1280px; margin: 0 auto; padding: 26px 20px 72px; }
+  .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 26px 28px; margin-bottom: 24px; }
+  .hero h1 { margin: 0 0 8px; font-size: 1.65rem; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .spec-box { margin-top: 16px; background: var(--surface-2); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 18px; font-size: 0.89rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(540px, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; display: block; cursor: zoom-in; background: #111; }
+  .card-body { padding: 16px 18px; }
+  .card-title { font-weight: 800; font-size: 1.04rem; margin-bottom: 4px; }
+  .card-role { font-size: 0.84rem; color: var(--accent); font-weight: 700; margin-bottom: 6px; }
+  .card-note { font-size: 0.86rem; color: var(--muted); }
+  #lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.9); display: none; align-items: center; justify-content: center; z-index: 999; padding: 24px; cursor: zoom-out; }
+  #lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 12px; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <span>🌳 Magic Tree House — Master Architectural Bible</span>
+      <span class="pill">Series Standard (Books 1–12) · 4 Master Sheets</span>
+    </div>
+    <nav class="nav">
+      <a class="btn" href="https://kingspledu.github.io/mth01-dinosaurs-cinema-v2/" target="_blank">🦕 1권 ↗</a>
+      <a class="btn" href="https://kingspledu.github.io/mth02-knight-cinema-v2/" target="_blank">🛡️ 2권 ↗</a>
+      <a class="btn" href="https://kingspledu.github.io/mth03-mummies-cinema-v2/" target="_blank">🏺 3권 ↗</a>
+      <a class="btn" href="https://kingspledu.github.io/mth04-pirates-cinema-v2/" target="_blank">🏴‍☠️ 4권 ↗</a>
+      <a class="btn" href="https://kingspledu.github.io/night-of-the-ninjas-cinema-v2/" target="_blank">🥷 5권 ↗</a>
+      <button class="btn" id="themeBtn">☀️ 라이트</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <h1>매직 트리하우스 전 시리즈 공용 — 마스터 건축 일관성 바이블 (4종)</h1>
+    <p>1~12권 전 시리즈에 동일하게 적용되는 여유 있는 서재형(3.0m × 3.0m) 트리하우스 외관 · 참나무 · 내부 4면 · 바닥 구멍/밧줄 사다리 · 시대별 숙주 나무 변형 기준 시트</p>
+    <div class="spec-box">
+      <strong>📐 전권 불변 건축 스펙 (Master Spatial Blueprint):</strong><br/>
+      • <strong>외관 &amp; 나무:</strong> <code>3.0m × 3.0m × 2.4m</code> 풍화된 회갈색 오크 판자 오두막 · 삼나무 널빤지 박공지붕 · 프로그 크릭 최고 높이 고목 참나무의 <strong>Y자 두 굵은 주가지 사이</strong>에 안착.<br/>
+      • <strong>창문 (정면 북벽):</strong> 열린 정사각형 창문 <strong>딱 1개</strong>(<code>90×90cm</code>, 두꺼운 나무 창턱) — 창문 사다리 영구 0%.<br/>
+      • <strong>내부 서재형 배치:</strong> 좌측·후면 벽 <strong>소박한 원목 3단 나무 책장 + 바닥 책 더미</strong> · 우측 앞 코너 <strong><code>70×70cm</code> 사각 바닥 출입구 구멍 + 내측 들보 매듭 밧줄 사다리</strong> · 바닥 중앙 <strong>음각 대문자 'M'</strong>.
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <img src="assets/treehouse_master/mth_treehouse_01_exterior_oak.jpg?v=100" alt="Master Tree House Exterior & Oak Tree" onclick="openLb(this.src)" />
+      <div class="card-body">
+        <div class="card-title">1. 프로그 크릭 참나무 &amp; 트리하우스 외관 4뷰</div>
+        <div class="card-role">정면 · 측면 3/4 · 바닥 로우앵글 · 수관층 버즈아이</div>
+        <div class="card-note">Y자 거대 참나무 가지 사이에 얹힌 3.0m×3.0m 오크 판자 오두막, 삼나무 박공지붕, 단일 정면 사각 창문, 밑면 바닥 구멍에서 수직으로 내려오는 긴 밧줄 사다리.</div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="assets/treehouse_master/mth_treehouse_02_interior_4walls.jpg?v=100" alt="Master Tree House Interior 4 Walls" onclick="openLb(this.src)" />
+      <div class="card-body">
+        <div class="card-title">2. 여유 있는 서재형 내부 4면 구조 (3.0m × 3.0m)</div>
+        <div class="card-role">정면 창문 벽 · 좌/후면 원목 책장+책 더미 · 우측 바닥 구멍 · 전체 조감</div>
+        <div class="card-note">노출 서까래 박공 천장(2.4m), 정면 단일 창문, 좌·후면 3단 원목 책장과 바닥 책 더미, 우측 앞 코너 70×70cm 바닥 구멍의 위치와 치수를 전권 영구 고정.</div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="assets/treehouse_master/mth_treehouse_03_hatch_ladder_m.jpg?v=100" alt="Entry Hatch, Rope Ladder & Carved M Details" onclick="openLb(this.src)" />
+      <div class="card-body">
+        <div class="card-title">3. 바닥 구멍(Hatch) · 밧줄 사다리 매듭 · 바닥 음각 'M' 디테일</div>
+        <div class="card-role">위에서 내려다본 구멍 · 들보 매듭 고정부 · 오두막 밑면 출입구 · 음각 'M'</div>
+        <div class="card-note">바닥 구멍 안쪽 오크 들보에 단단히 묶인 마 밧줄 사다리 구조와, 나무집 바닥 중앙 오크 판자에 직접 음각된 대문자 'M' 디테일.</div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="assets/treehouse_master/mth_treehouse_04_era_variants.jpg?v=100" alt="Era Host Tree Continuity Variants" onclick="openLb(this.src)" />
+      <div class="card-body">
+        <div class="card-title">4. 시대 이동 시 숙주 나무 변형 기준 4뷰 (오두막 본체 100% 불변)</div>
+        <div class="card-role">백악기 참나무(1권) · 카리브해 야자수(4권) · 아마존 카폭나무(6권) · 고대 일본 소나무(5권)</div>
+        <div class="card-note">어느 시대로 이동해도 트리하우스 본체·지붕·창문·바닥 구멍 밧줄 사다리는 100% 동일하게 유지되고, 오직 숙주 나무와 배경 시대만 자연스럽게 바뀜.</div>
+      </div>
+    </article>
+  </section>
+</main>
+<div id="lightbox" onclick="this.style.display='none'"><img id="lbImg" src="" alt="" /></div>
+<script>
+function openLb(src) { document.getElementById('lbImg').src = src; document.getElementById('lightbox').style.display = 'flex'; }
+document.getElementById('themeBtn').onclick = () => {
+  const cur = document.documentElement.getAttribute('data-theme');
+  document.documentElement.setAttribute('data-theme', cur === 'light' ? '' : 'light');
+  document.getElementById('themeBtn').textContent = cur === 'light' ? '☀️ 라이트' : '🌙 다크';
+};
+</script>
+</body>
+</html>
